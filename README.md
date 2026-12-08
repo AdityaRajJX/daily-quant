@@ -1,2 +1,39 @@
 # daily-quant
-Solving one Problem a day! It's all quants in the end
+
+One problem a day: probability puzzles, machine learning from scratch, and data structures and algorithms, each solved and explained.
+
+The days rotate across three tracks, in order:
+
+1. **Probability and brainteasers.** Expectation, conditioning, and short puzzles, with the argument written out.
+2. **ML from scratch with NumPy.** Models and algorithms implemented directly. A library is not used to fit the model.
+3. **DSA.** A data structure or algorithm, with the idea and its complexity explained.
+
+Then the rotation returns to probability. Each day is one folder: a write-up in `README.md` and a short `solution.py` that checks the result.
+
+## Folder layout
+
+```text
+.
+├── probability/
+│   └── 001-expected-coin-flips-until-hh/
+│       ├── README.md
+│       └── solution.py
+├── ml-from-scratch/
+│   └── README.md
+├── dsa/
+│   └── README.md
+├── LICENSE
+└── README.md
+```
+
+Problem folders are named `NNN-short-title`, where `NNN` is the day number. `ml-from-scratch/` and `dsa/` have no problems yet. From a problem folder, run:
+
+```bash
+python solution.py
+```
+
+## Progress
+
+| Day | Date | Track | Problem | Link |
+| --- | --- | --- | --- | --- |
+| 1 | 2026-12-08 | Probability | Expected flips until HH vs HT | [probability/001-expected-coin-flips-until-hh](probability/001-expected-coin-flips-until-hh/) |

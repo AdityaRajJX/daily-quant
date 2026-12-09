@@ -19,6 +19,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │       ├── README.md
 │       └── solution.py
 ├── ml-from-scratch/
+│   ├── 002-linear-regression-gd-vs-normal/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── dsa/
 │   └── README.md
@@ -26,7 +29,7 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 └── README.md
 ```
 
-Problem folders are named `NNN-short-title`, where `NNN` is the day number. `ml-from-scratch/` and `dsa/` have no problems yet. From a problem folder, run:
+Problem folders are named `NNN-short-title`, where `NNN` is the day number. `dsa/` has no problems yet. From a problem folder, run:
 
 ```bash
 python solution.py
@@ -37,3 +40,4 @@ python solution.py
 | Day | Date | Track | Problem | Link |
 | --- | --- | --- | --- | --- |
 | 1 | 2026-12-08 | Probability | Expected flips until HH vs HT | [probability/001-expected-coin-flips-until-hh](probability/001-expected-coin-flips-until-hh/) |
+| 2 | 2026-12-09 | ML from scratch | Linear regression: gradient descent vs normal equation | [ml-from-scratch/002-linear-regression-gd-vs-normal](ml-from-scratch/002-linear-regression-gd-vs-normal/) |

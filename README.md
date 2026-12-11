@@ -24,12 +24,15 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   │   └── solution.py
 │   └── README.md
 ├── dsa/
+│   ├── 003-sliding-window-maximum-deque/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── LICENSE
 └── README.md
 ```
 
-Problem folders are named `NNN-short-title`, where `NNN` is the day number. `dsa/` has no problems yet. From a problem folder, run:
+Problem folders are named `NNN-short-title`, where `NNN` is the day number. From a problem folder, run:
 
 ```bash
 python solution.py
@@ -41,3 +44,4 @@ python solution.py
 | --- | --- | --- | --- | --- |
 | 1 | 2026-12-08 | Probability | Expected flips until HH vs HT | [probability/001-expected-coin-flips-until-hh](probability/001-expected-coin-flips-until-hh/) |
 | 2 | 2026-12-09 | ML from scratch | Linear regression: gradient descent vs normal equation | [ml-from-scratch/002-linear-regression-gd-vs-normal](ml-from-scratch/002-linear-regression-gd-vs-normal/) |
+| 3 | 2026-12-11 | DSA | Sliding window maximum with a monotonic deque | [dsa/003-sliding-window-maximum-deque](dsa/003-sliding-window-maximum-deque/) |

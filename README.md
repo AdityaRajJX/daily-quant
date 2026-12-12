@@ -15,7 +15,10 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 ```text
 .
 ├── probability/
-│   └── 001-expected-coin-flips-until-hh/
+│   ├── 001-expected-coin-flips-until-hh/
+│   │   ├── README.md
+│   │   └── solution.py
+│   └── 004-expected-die-rolls-all-faces/
 │       ├── README.md
 │       └── solution.py
 ├── ml-from-scratch/
@@ -45,3 +48,4 @@ python solution.py
 | 1 | 2026-12-08 | Probability | Expected flips until HH vs HT | [probability/001-expected-coin-flips-until-hh](probability/001-expected-coin-flips-until-hh/) |
 | 2 | 2026-12-09 | ML from scratch | Linear regression: gradient descent vs normal equation | [ml-from-scratch/002-linear-regression-gd-vs-normal](ml-from-scratch/002-linear-regression-gd-vs-normal/) |
 | 3 | 2026-12-11 | DSA | Sliding window maximum with a monotonic deque | [dsa/003-sliding-window-maximum-deque](dsa/003-sliding-window-maximum-deque/) |
+| 4 | 2026-12-12 | Probability | Expected die rolls until every face appears | [probability/004-expected-die-rolls-all-faces](probability/004-expected-die-rolls-all-faces/) |

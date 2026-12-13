@@ -25,6 +25,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 002-linear-regression-gd-vs-normal/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 005-logistic-regression-from-scratch/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── dsa/
 │   ├── 003-sliding-window-maximum-deque/
@@ -49,3 +52,4 @@ python solution.py
 | 2 | 2026-12-09 | ML from scratch | Linear regression: gradient descent vs normal equation | [ml-from-scratch/002-linear-regression-gd-vs-normal](ml-from-scratch/002-linear-regression-gd-vs-normal/) |
 | 3 | 2026-12-11 | DSA | Sliding window maximum with a monotonic deque | [dsa/003-sliding-window-maximum-deque](dsa/003-sliding-window-maximum-deque/) |
 | 4 | 2026-12-12 | Probability | Expected die rolls until every face appears | [probability/004-expected-die-rolls-all-faces](probability/004-expected-die-rolls-all-faces/) |
+| 5 | 2026-12-13 | ML from scratch | Logistic regression from scratch | [ml-from-scratch/005-logistic-regression-from-scratch](ml-from-scratch/005-logistic-regression-from-scratch/) |

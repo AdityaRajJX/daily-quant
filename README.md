@@ -33,6 +33,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 003-sliding-window-maximum-deque/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 006-count-subarrays-with-target-sum/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── LICENSE
 └── README.md
@@ -53,3 +56,4 @@ python solution.py
 | 3 | 2026-12-11 | DSA | Sliding window maximum with a monotonic deque | [dsa/003-sliding-window-maximum-deque](dsa/003-sliding-window-maximum-deque/) |
 | 4 | 2026-12-12 | Probability | Expected die rolls until every face appears | [probability/004-expected-die-rolls-all-faces](probability/004-expected-die-rolls-all-faces/) |
 | 5 | 2026-12-13 | ML from scratch | Logistic regression from scratch | [ml-from-scratch/005-logistic-regression-from-scratch](ml-from-scratch/005-logistic-regression-from-scratch/) |
+| 6 | 2026-12-15 | DSA | Count subarrays with a target sum | [dsa/006-count-subarrays-with-target-sum](dsa/006-count-subarrays-with-target-sum/) |

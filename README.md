@@ -18,7 +18,10 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 001-expected-coin-flips-until-hh/
 │   │   ├── README.md
 │   │   └── solution.py
-│   └── 004-expected-die-rolls-all-faces/
+│   ├── 004-expected-die-rolls-all-faces/
+│   │   ├── README.md
+│   │   └── solution.py
+│   └── 007-two-alerts-one-regime/
 │       ├── README.md
 │       └── solution.py
 ├── ml-from-scratch/
@@ -57,3 +60,4 @@ python solution.py
 | 4 | 2026-12-12 | Probability | Expected die rolls until every face appears | [probability/004-expected-die-rolls-all-faces](probability/004-expected-die-rolls-all-faces/) |
 | 5 | 2026-12-13 | ML from scratch | Logistic regression from scratch | [ml-from-scratch/005-logistic-regression-from-scratch](ml-from-scratch/005-logistic-regression-from-scratch/) |
 | 6 | 2026-12-15 | DSA | Count subarrays with a target sum | [dsa/006-count-subarrays-with-target-sum](dsa/006-count-subarrays-with-target-sum/) |
+| 7 | 2026-12-16 | Probability | Two alerts, one market regime | [probability/007-two-alerts-one-regime](probability/007-two-alerts-one-regime/) |

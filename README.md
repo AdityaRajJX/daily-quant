@@ -21,7 +21,10 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 004-expected-die-rolls-all-faces/
 │   │   ├── README.md
 │   │   └── solution.py
-│   └── 007-two-alerts-one-regime/
+│   ├── 007-two-alerts-one-regime/
+│   │   ├── README.md
+│   │   └── solution.py
+│   └── 010-price-barrier-random-walk/
 │       ├── README.md
 │       └── solution.py
 ├── ml-from-scratch/
@@ -69,3 +72,4 @@ python solution.py
 | 7 | 2026-12-16 | Probability | Two alerts, one market regime | [probability/007-two-alerts-one-regime](probability/007-two-alerts-one-regime/) |
 | 8 | 2026-12-17 | ML from scratch | PCA from scratch: find a shared factor | [ml-from-scratch/008-pca-from-scratch](ml-from-scratch/008-pca-from-scratch/) |
 | 9 | 2026-12-18 | DSA | Rolling median of trade prices | [dsa/009-rolling-median-trade-prices](dsa/009-rolling-median-trade-prices/) |
+| 10 | 2026-12-19 | Probability | Which price barrier hits first? | [probability/010-price-barrier-random-walk](probability/010-price-barrier-random-walk/) |

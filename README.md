@@ -37,6 +37,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 008-pca-from-scratch/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 011-kmeans-market-snapshots/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── dsa/
 │   ├── 003-sliding-window-maximum-deque/
@@ -73,3 +76,4 @@ python solution.py
 | 8 | 2026-12-17 | ML from scratch | PCA from scratch: find a shared factor | [ml-from-scratch/008-pca-from-scratch](ml-from-scratch/008-pca-from-scratch/) |
 | 9 | 2026-12-18 | DSA | Rolling median of trade prices | [dsa/009-rolling-median-trade-prices](dsa/009-rolling-median-trade-prices/) |
 | 10 | 2026-12-19 | Probability | Which price barrier hits first? | [probability/010-price-barrier-random-walk](probability/010-price-barrier-random-walk/) |
+| 11 | 2026-12-20 | ML from scratch | K-means: cluster market snapshots | [ml-from-scratch/011-kmeans-market-snapshots](ml-from-scratch/011-kmeans-market-snapshots/) |

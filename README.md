@@ -51,6 +51,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 009-rolling-median-trade-prices/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 012-price-drawdown-segment-tree/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── LICENSE
 └── README.md
@@ -77,3 +80,4 @@ python solution.py
 | 9 | 2026-12-18 | DSA | Rolling median of trade prices | [dsa/009-rolling-median-trade-prices](dsa/009-rolling-median-trade-prices/) |
 | 10 | 2026-12-19 | Probability | Which price barrier hits first? | [probability/010-price-barrier-random-walk](probability/010-price-barrier-random-walk/) |
 | 11 | 2026-12-20 | ML from scratch | K-means: cluster market snapshots | [ml-from-scratch/011-kmeans-market-snapshots](ml-from-scratch/011-kmeans-market-snapshots/) |
+| 12 | 2026-12-21 | DSA | Largest price drawdown after corrections | [dsa/012-price-drawdown-segment-tree](dsa/012-price-drawdown-segment-tree/) |

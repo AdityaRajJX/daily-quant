@@ -24,7 +24,10 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 007-two-alerts-one-regime/
 │   │   ├── README.md
 │   │   └── solution.py
-│   └── 010-price-barrier-random-walk/
+│   ├── 010-price-barrier-random-walk/
+│   │   ├── README.md
+│   │   └── solution.py
+│   └── 013-backtest-winner-selection/
 │       ├── README.md
 │       └── solution.py
 ├── ml-from-scratch/
@@ -81,3 +84,4 @@ python solution.py
 | 10 | 2026-12-19 | Probability | Which price barrier hits first? | [probability/010-price-barrier-random-walk](probability/010-price-barrier-random-walk/) |
 | 11 | 2026-12-20 | ML from scratch | K-means: cluster market snapshots | [ml-from-scratch/011-kmeans-market-snapshots](ml-from-scratch/011-kmeans-market-snapshots/) |
 | 12 | 2026-12-21 | DSA | Largest price drawdown after corrections | [dsa/012-price-drawdown-segment-tree](dsa/012-price-drawdown-segment-tree/) |
+| 13 | 2026-12-22 | Probability | Is the best backtest actually the best strategy? | [probability/013-backtest-winner-selection](probability/013-backtest-winner-selection/) |

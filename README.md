@@ -60,6 +60,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 012-price-drawdown-segment-tree/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 015-merge-trade-feeds/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── LICENSE
 └── README.md
@@ -89,3 +92,4 @@ python solution.py
 | 12 | 2026-12-21 | DSA | Largest price drawdown after corrections | [dsa/012-price-drawdown-segment-tree](dsa/012-price-drawdown-segment-tree/) |
 | 13 | 2026-12-22 | Probability | Is the best backtest actually the best strategy? | [probability/013-backtest-winner-selection](probability/013-backtest-winner-selection/) |
 | 14 | 2026-12-23 | ML from scratch | Decision tree: learn a nonlinear risk flag | [ml-from-scratch/014-decision-tree-risk-flags](ml-from-scratch/014-decision-tree-risk-flags/) |
+| 15 | 2026-12-24 | DSA | Merge sorted trade feeds with a min-heap | [dsa/015-merge-trade-feeds](dsa/015-merge-trade-feeds/) |

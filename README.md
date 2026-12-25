@@ -27,7 +27,10 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 010-price-barrier-random-walk/
 │   │   ├── README.md
 │   │   └── solution.py
-│   └── 013-backtest-winner-selection/
+│   ├── 013-backtest-winner-selection/
+│   │   ├── README.md
+│   │   └── solution.py
+│   └── 016-flagged-order-positions/
 │       ├── README.md
 │       └── solution.py
 ├── ml-from-scratch/
@@ -93,3 +96,4 @@ python solution.py
 | 13 | 2026-12-22 | Probability | Is the best backtest actually the best strategy? | [probability/013-backtest-winner-selection](probability/013-backtest-winner-selection/) |
 | 14 | 2026-12-23 | ML from scratch | Decision tree: learn a nonlinear risk flag | [ml-from-scratch/014-decision-tree-risk-flags](ml-from-scratch/014-decision-tree-risk-flags/) |
 | 15 | 2026-12-24 | DSA | Merge sorted trade feeds with a min-heap | [dsa/015-merge-trade-feeds](dsa/015-merge-trade-feeds/) |
+| 16 | 2026-12-25 | Probability | When does the second flagged order appear? | [probability/016-flagged-order-positions](probability/016-flagged-order-positions/) |

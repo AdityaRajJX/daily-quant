@@ -49,6 +49,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 014-decision-tree-risk-flags/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 017-ridge-correlated-signals/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── dsa/
 │   ├── 003-sliding-window-maximum-deque/
@@ -97,3 +100,4 @@ python solution.py
 | 14 | 2026-12-23 | ML from scratch | Decision tree: learn a nonlinear risk flag | [ml-from-scratch/014-decision-tree-risk-flags](ml-from-scratch/014-decision-tree-risk-flags/) |
 | 15 | 2026-12-24 | DSA | Merge sorted trade feeds with a min-heap | [dsa/015-merge-trade-feeds](dsa/015-merge-trade-feeds/) |
 | 16 | 2026-12-25 | Probability | When does the second flagged order appear? | [probability/016-flagged-order-positions](probability/016-flagged-order-positions/) |
+| 17 | 2026-12-26 | ML from scratch | Ridge regression: when signals agree too much | [ml-from-scratch/017-ridge-correlated-signals](ml-from-scratch/017-ridge-correlated-signals/) |

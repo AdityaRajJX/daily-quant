@@ -69,6 +69,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 015-merge-trade-feeds/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 018-weighted-trade-scheduling/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── LICENSE
 └── README.md
@@ -101,3 +104,4 @@ python solution.py
 | 15 | 2026-12-24 | DSA | Merge sorted trade feeds with a min-heap | [dsa/015-merge-trade-feeds](dsa/015-merge-trade-feeds/) |
 | 16 | 2026-12-25 | Probability | When does the second flagged order appear? | [probability/016-flagged-order-positions](probability/016-flagged-order-positions/) |
 | 17 | 2026-12-26 | ML from scratch | Ridge regression: when signals agree too much | [ml-from-scratch/017-ridge-correlated-signals](ml-from-scratch/017-ridge-correlated-signals/) |
+| 18 | 2026-12-27 | DSA | Choose the best non-overlapping trade windows | [dsa/018-weighted-trade-scheduling](dsa/018-weighted-trade-scheduling/) |

@@ -30,7 +30,10 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 013-backtest-winner-selection/
 │   │   ├── README.md
 │   │   └── solution.py
-│   └── 016-flagged-order-positions/
+│   ├── 016-flagged-order-positions/
+│   │   ├── README.md
+│   │   └── solution.py
+│   └── 019-order-batch-overflow/
 │       ├── README.md
 │       └── solution.py
 ├── ml-from-scratch/
@@ -105,3 +108,4 @@ python solution.py
 | 16 | 2026-12-25 | Probability | When does the second flagged order appear? | [probability/016-flagged-order-positions](probability/016-flagged-order-positions/) |
 | 17 | 2026-12-26 | ML from scratch | Ridge regression: when signals agree too much | [ml-from-scratch/017-ridge-correlated-signals](ml-from-scratch/017-ridge-correlated-signals/) |
 | 18 | 2026-12-27 | DSA | Choose the best non-overlapping trade windows | [dsa/018-weighted-trade-scheduling](dsa/018-weighted-trade-scheduling/) |
+| 19 | 2026-12-28 | Probability | Will a burst of order batches overflow the buffer? | [probability/019-order-batch-overflow](probability/019-order-batch-overflow/) |

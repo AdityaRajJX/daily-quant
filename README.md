@@ -55,6 +55,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 017-ridge-correlated-signals/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 020-gaussian-naive-bayes-market-regimes/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── dsa/
 │   ├── 003-sliding-window-maximum-deque/
@@ -109,3 +112,4 @@ python solution.py
 | 17 | 2026-12-26 | ML from scratch | Ridge regression: when signals agree too much | [ml-from-scratch/017-ridge-correlated-signals](ml-from-scratch/017-ridge-correlated-signals/) |
 | 18 | 2026-12-27 | DSA | Choose the best non-overlapping trade windows | [dsa/018-weighted-trade-scheduling](dsa/018-weighted-trade-scheduling/) |
 | 19 | 2026-12-28 | Probability | Will a burst of order batches overflow the buffer? | [probability/019-order-batch-overflow](probability/019-order-batch-overflow/) |
+| 20 | 2026-12-29 | ML from scratch | Can two market features identify a regime? | [ml-from-scratch/020-gaussian-naive-bayes-market-regimes](ml-from-scratch/020-gaussian-naive-bayes-market-regimes/) |

@@ -78,6 +78,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 018-weighted-trade-scheduling/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 021-streaming-order-event-patterns-kmp/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── LICENSE
 └── README.md
@@ -113,3 +116,4 @@ python solution.py
 | 18 | 2026-12-27 | DSA | Choose the best non-overlapping trade windows | [dsa/018-weighted-trade-scheduling](dsa/018-weighted-trade-scheduling/) |
 | 19 | 2026-12-28 | Probability | Will a burst of order batches overflow the buffer? | [probability/019-order-batch-overflow](probability/019-order-batch-overflow/) |
 | 20 | 2026-12-29 | ML from scratch | Can two market features identify a regime? | [ml-from-scratch/020-gaussian-naive-bayes-market-regimes](ml-from-scratch/020-gaussian-naive-bayes-market-regimes/) |
+| 21 | 2026-12-30 | DSA | Find overlapping order-event patterns in a stream | [dsa/021-streaming-order-event-patterns-kmp](dsa/021-streaming-order-event-patterns-kmp/) |

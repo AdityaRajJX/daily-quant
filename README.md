@@ -33,7 +33,10 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 016-flagged-order-positions/
 │   │   ├── README.md
 │   │   └── solution.py
-│   └── 019-order-batch-overflow/
+│   ├── 019-order-batch-overflow/
+│   │   ├── README.md
+│   │   └── solution.py
+│   └── 022-random-snapshot-wait/
 │       ├── README.md
 │       └── solution.py
 ├── ml-from-scratch/
@@ -117,3 +120,4 @@ python solution.py
 | 19 | 2026-12-28 | Probability | Will a burst of order batches overflow the buffer? | [probability/019-order-batch-overflow](probability/019-order-batch-overflow/) |
 | 20 | 2026-12-29 | ML from scratch | Can two market features identify a regime? | [ml-from-scratch/020-gaussian-naive-bayes-market-regimes](ml-from-scratch/020-gaussian-naive-bayes-market-regimes/) |
 | 21 | 2026-12-30 | DSA | Find overlapping order-event patterns in a stream | [dsa/021-streaming-order-event-patterns-kmp](dsa/021-streaming-order-event-patterns-kmp/) |
+| 22 | 2026-12-31 | Probability | Why does a random status check see long update gaps? | [probability/022-random-snapshot-wait](probability/022-random-snapshot-wait/) |

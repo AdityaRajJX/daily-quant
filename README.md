@@ -61,6 +61,9 @@ Then the rotation returns to probability. Each day is one folder: a write-up in 
 │   ├── 020-gaussian-naive-bayes-market-regimes/
 │   │   ├── README.md
 │   │   └── solution.py
+│   ├── 023-knn-scaled-market-neighbors/
+│   │   ├── README.md
+│   │   └── solution.py
 │   └── README.md
 ├── dsa/
 │   ├── 003-sliding-window-maximum-deque/
@@ -121,3 +124,4 @@ python solution.py
 | 20 | 2026-12-29 | ML from scratch | Can two market features identify a regime? | [ml-from-scratch/020-gaussian-naive-bayes-market-regimes](ml-from-scratch/020-gaussian-naive-bayes-market-regimes/) |
 | 21 | 2026-12-30 | DSA | Find overlapping order-event patterns in a stream | [dsa/021-streaming-order-event-patterns-kmp](dsa/021-streaming-order-event-patterns-kmp/) |
 | 22 | 2026-12-31 | Probability | Why does a random status check see long update gaps? | [probability/022-random-snapshot-wait](probability/022-random-snapshot-wait/) |
+| 23 | 2027-01-02 | ML from scratch | Which market snapshots are really nearest? | [ml-from-scratch/023-knn-scaled-market-neighbors](ml-from-scratch/023-knn-scaled-market-neighbors/) |
